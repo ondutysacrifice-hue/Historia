@@ -2,6 +2,11 @@ print("Así empieza la historia navideña")
 print("Es medianoche y escuchas ruido en el salón")
 decisión = input("¿Qué haces? (mirar/nada)")
 if decisión == "mirar":
-	print("INCOMPLETO")
+	print("Cuando vas a mirar te encuentras con que alguien o algo a roto la ventana")
+	decisión = input("¿Qué haces? (encerrarte/revisar)")
+if decisión = encerrarte:
+print("Te encierras en el armario y llamas a urgencias pidiendo ayuda, pero acabas desmayándote antes de que llegue la ayuda")
 else:
-	print("INCOMPLETO")
+	print("Al revisar te encuentras con que Paco (un vecino muy mayor) se confundio de casa y al no funcionar la llave entró por la ventana, dejo los fogones sacando gas sin querer, depues de hablar del mal entendido y pagarte la ventana paco se va a su casa tranquilamente")
+else:
+	print("Decides no hacer nada, al cabo de 10 minutos te quedas dormido poco a poco (te has desmayado por una fuga de gas)")
